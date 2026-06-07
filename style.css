@@ -1,0 +1,111 @@
+body{
+    font-family:Oswald;
+    background-color: red;
+}
+
+.container{
+    width: 600px;
+    margin: auto;
+    background:yellow;
+    padding: 30px;
+    margin-top: 30px;
+    border-radius: 15px;
+}
+.form-section {
+    /* width:475px; */
+    width:95%;
+}
+h1{
+    text-align: center;
+}
+
+input{
+    width: 100%;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 15px;
+}
+
+input:hover{
+    background-color: sandybrown;
+    color: black;
+    transition: 0.3s;
+}
+
+button{
+    padding: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.contact{
+    background-color: burlywood;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 15px;
+}
+
+.actions{
+    margin-top: 10px;
+}
+
+.edit{
+    background: blue;
+   border-radius: 10px;
+    color: white;
+    width:20%;
+}
+
+.edit:hover{
+    background-color: yellow;
+    color: red;
+}
+.delete{
+    background: red;
+     border-radius: 10px;
+    color: white;
+    width:20%;
+
+}
+
+.delete:hover{
+background-color: yellow;
+color: red;
+}
+
+.search{
+    width: 20%;
+    background-color: burlywood;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 12px;
+}
+
+.search:hover{
+    background-color: yellow;
+    color: red;
+}
+
+#name{
+    margin-top: 10px;
+    border-radius: 10px;
+}
+#email{
+    margin-top: 10px;
+}
+
+#phone{
+    border-radius: 15px;
+}
+#addBtn{
+    margin-top: 10px;
+    background-color: blue;
+    color: black;
+    border-radius: 12px;
+}
+
+#addBtn:hover{
+    background-color: yellow;
+    color: red;
+}
+
